@@ -21,7 +21,7 @@ the daemon and CLI alone; Open JUNC needs the desktop app (`junc-gui`).
 You need JUNC itself first (`junc`, and `junc-gui` for the window).
 
 ```sh
-omarchy plugin add https://github.com/ejsergeev/junc-omarchy.git --enable
+omarchy plugin add https://github.com/ejsergeev/junc-omarchy-plugin.git --enable
 ```
 
 Update it with `omarchy plugin update io.github.ejsergeev.junc`, remove it
