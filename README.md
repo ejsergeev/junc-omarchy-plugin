@@ -14,6 +14,8 @@ The plugin only talks to the `junc` command: it follows
 `junc --json watch` and runs `junc enable` / `junc disable`. It works with
 the daemon and CLI alone; Open JUNC needs the desktop app (`junc-gui`).
 
+![The popup: JUNC, 2 on, Capturing: Spotify, Soundux, Firefox, a switch for Virtual Mic for Zoom (Default input) and for the Firefox → OBS Cable, and Open JUNC](design.png)
+
 ## Install
 
 You need JUNC itself first (`junc`, and `junc-gui` for the window).
